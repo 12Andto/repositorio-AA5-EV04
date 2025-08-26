@@ -1,0 +1,13 @@
+ENDPOINTS - Evidencia AA5-EV04
+
+1. Registro de usuario
+   Método: POST
+   URL: http://localhost/servicio_web/register.php
+
+2. Inicio de sesión
+   Método: POST
+   URL: http://localhost/servicio_web/login.php
+
+
+
+https://github.com/12Andto/repositorio-AA5-EV04.git

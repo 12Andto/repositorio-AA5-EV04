@@ -1,0 +1,23 @@
+ENDPOINTS API - Evidencia GA7-220501096-AA5-EV02
+
+1) Registrar usuario
+   Método: POST
+   URL: http://localhost/servicio_web/register.php
+   Body (JSON):
+   {
+     "usuario": "andrea",
+     "contrasena": "12345"
+   }
+
+2) Login usuario
+   Método: POST
+   URL: http://localhost/servicio_web/login.php
+   Body (JSON):
+   {
+     "usuario": "andrea",
+     "contrasena": "12345"
+   }
+
+3) Listar productos
+   Método: GET
+   URL: http://localhost/servicio_web/productos.php
